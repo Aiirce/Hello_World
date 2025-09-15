@@ -1,1 +1,1 @@
-print("Hola mundo desde python")
+print("Hola Mundo, esta es la versión 2")
